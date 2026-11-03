@@ -84,6 +84,7 @@ was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
 
 ## OUTPUT
+<img width="1920" height="1080" alt="Screenshot (12)" src="https://github.com/user-attachments/assets/e4d6ff56-b82c-42d4-801f-82b5724b8924" />
 
 
 
